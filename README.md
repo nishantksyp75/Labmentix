@@ -1,96 +1,233 @@
-# Netflix Movies and TV Shows – EDA & Clustering
+# Netflix Movies & TV Shows – EDA and Clustering
 
-## Project Overview
-This project focuses on analyzing the Netflix Movies and TV Shows dataset using Exploratory Data Analysis (EDA) and Unsupervised Machine Learning concepts.
+**Internship Project | Labmentix**  
+**Domain:** Media & Entertainment  
+**Project Type:** Exploratory Data Analysis and Unsupervised Machine Learning  
+**Contribution:** Individual
 
-The objective is to explore Netflix's content library, identify meaningful patterns, understand relationships between different variables, and group content based on selected characteristics.
+---
 
-## Business Objective
-The main business objective is to understand the composition and distribution of Netflix's content library.
+## 1. Project Overview
 
-The analysis aims to help identify:
-- The distribution of Movies and TV Shows.
-- Popular genres and content-producing countries.
-- Trends in content addition and release years.
-- Content ratings and duration patterns.
-- Similarities and patterns among titles through clustering.
+This project presents an analytical study of Netflix's Movies and TV Shows catalogue using Exploratory Data Analysis (EDA), data visualization, and K-Means clustering.
 
-These insights can support content portfolio analysis and help inform future content acquisition and production decisions.
+The objective is to identify patterns in Netflix's content library, examine relationships between content attributes, and explore meaningful groups of titles using unsupervised machine learning.
 
-## Dataset Description
-The dataset contains information about Netflix Movies and TV Shows, including:
+## 2. Business Objective
 
-- `show_id`
-- `type`
-- `title`
-- `director`
-- `cast`
-- `country`
-- `date_added`
-- `release_year`
-- `rating`
-- `duration`
-- `listed_in`
-- `description`
+To analyze Netflix's content catalogue, understand its distribution across different attributes, and identify meaningful content segments through clustering.
 
-## Project Workflow
+The insights can support content portfolio evaluation, content diversity analysis, and strategic content planning.
 
-### 1. Data Understanding
-- Loaded the dataset.
-- Examined rows, columns, and data types.
-- Checked duplicate and missing values.
+## 3. Project Workflow
 
-### 2. Data Cleaning and Preprocessing
-- Handled missing values.
-- Checked duplicate records.
-- Converted the date column into datetime format.
-- Prepared the dataset for analysis.
+The following flowchart represents the overall analytical process.
 
-### 3. Exploratory Data Analysis
-Created visualizations to understand:
-- Movies vs TV Shows distribution.
-- Popular genres.
-- Content-producing countries.
-- Content addition trends.
-- Release-year patterns.
-- Top directors.
-- Movie duration distribution.
-- Content ratings.
-- Correlation between numerical variables.
-- Relationships between variables using a pair plot.
+```mermaid
+flowchart TD
+    A["Netflix Dataset"] --> B["Data Understanding"]
+    B --> C["Data Cleaning"]
+    C --> D["Data Preprocessing"]
+    D --> E["Exploratory Data Analysis"]
+    E --> F["Data Visualization"]
+    F --> G["Feature Selection"]
+    G --> H["Feature Engineering"]
+    H --> I["Encoding and Scaling"]
+    I --> J["K-Means Clustering"]
+    J --> K["Cluster Evaluation"]
+    K --> L["Business Insights and Conclusion"]
+```
 
-### 4. Clustering
-The project also explores Unsupervised Machine Learning using K-Means clustering concepts, including feature selection, preprocessing, scaling, and cluster evaluation.
+## 4. Dataset Description
 
-## Technologies and Libraries Used
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Scikit-learn
-- Jupyter Notebook
-- Visual Studio Code
-- Git and GitHub
+The project uses the Netflix Movies and TV Shows dataset.
 
-## Key Learnings
-- Understanding and cleaning real-world datasets.
-- Performing exploratory data analysis.
-- Creating meaningful data visualizations.
-- Understanding relationships between variables.
-- Learning feature engineering and preprocessing for clustering.
-- Understanding the application of Unsupervised Machine Learning.
+Important attributes include:
 
-## Repository Contents
-- `EDA_&_Clustering_Netflix1.ipynb` – Project notebook.
-- `NETFLIX_MOVIES_AND_TV_SHOWS.csv` – Dataset file (check the exact filename in the repository).
+| Attribute | Description |
+|---|---|
+| show_id | Unique title identifier |
+| type | Movie or TV Show |
+| title | Content title |
+| director | Director name |
+| cast | Cast information |
+| country | Country of production |
+| date_added | Date added to Netflix |
+| release_year | Original release year |
+| rating | Content rating |
+| duration | Movie duration or TV Show seasons |
+| listed_in | Genre information |
+| description | Content description |
 
-## How to Run the Project
-1. Clone or download this repository.
+## 5. Exploratory Data Analysis
+
+EDA was performed to understand the distribution, characteristics, and relationships within Netflix's content library.
+
+### 5.1 Movies vs TV Shows
+
+Analyzes the distribution of Movies and TV Shows in the dataset.
+
+![Movies vs TV Shows](images/chart_01_movies_vs_tv_shows.png)
+
+### 5.2 Genre Distribution
+
+Identifies the most frequently occurring genres in Netflix's catalogue.
+
+![Genre Distribution](images/chart_02_genre_distribution.png)
+
+### 5.3 Country-wise Content Distribution
+
+Examines the countries contributing content to Netflix.
+
+![Country Distribution](images/chart_03_country_distribution.png)
+
+### 5.4 Content Addition Trends
+
+Analyzes how Netflix's content additions vary over time.
+
+![Content Addition Trends](images/chart_04_content_addition_trends.png)
+
+### 5.5 Release Year Analysis
+
+Explores the release-year distribution of Movies and TV Shows.
+
+![Release Year Analysis](images/chart_05_release_year_analysis.png)
+
+### 5.6 Top Directors
+
+Identifies directors with the highest number of titles in the dataset.
+
+![Top Directors](images/chart_06_top_directors.png)
+
+### 5.7 Movie Duration Distribution
+
+Examines the distribution of movie durations in minutes.
+
+![Movie Duration](images/chart_07_movie_duration.png)
+
+### 5.8 Content Rating Distribution
+
+Compares content ratings across Movies and TV Shows.
+
+![Content Ratings](images/chart_08_content_ratings.png)
+
+### 5.9 Correlation Heatmap
+
+Examines correlations between selected numerical variables.
+
+![Correlation Heatmap](images/chart_09_correlation_heatmap.png)
+
+### 5.10 Pair Plot
+
+Visualizes pairwise relationships between selected numerical features.
+
+![Pair Plot](images/chart_10_pair_plot.png)
+
+## 6. Clustering Methodology
+
+K-Means clustering is used to explore similarities between Netflix titles based on selected characteristics.
+
+### 6.1 Clustering Workflow
+
+```mermaid
+flowchart TD
+    A["Select Relevant Features"] --> B["Handle Duration Variables"]
+    B --> C["Encode Categorical Features"]
+    C --> D["Scale Numerical Features"]
+    D --> E["Determine Optimal K"]
+    E --> F["Elbow Method"]
+    E --> G["Silhouette Score"]
+    F --> H["K-Means Model"]
+    G --> H
+    H --> I["Assign Cluster Labels"]
+    I --> J["Visualize and Interpret Clusters"]
+```
+
+### 6.2 Clustering Evaluation
+
+**Elbow Method**
+
+Used to examine the relationship between the number of clusters and within-cluster sum of squares (WCSS).
+
+![Elbow Method](images/elbow_method.png)
+
+**Silhouette Analysis**
+
+Used to evaluate how well data points fit within their assigned clusters compared with other clusters.
+
+![Silhouette Score](images/silhouette_score.png)
+
+**Cluster Visualization**
+
+A visualization of the resulting clusters can be included after model execution.
+
+![Cluster Visualization](images/cluster_visualization.png)
+
+*Note: Add the actual evaluation and cluster visualizations generated by the executed notebook. Do not use placeholder images as final project results.*
+
+## 7. Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Pandas | Data manipulation |
+| NumPy | Numerical computation |
+| Matplotlib | Visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine learning |
+| Jupyter Notebook | Analysis environment |
+| Visual Studio Code | Development environment |
+| Git and GitHub | Version control |
+
+## 8. Repository Structure
+
+```text
+Labmentix/
+│
+├── EDA_&_Clustering_Netflix1.ipynb
+├── NETFLIX_MOVIES_AND_TV_SHOWS.csv
+├── README.md
+│
+└── images/
+    ├── chart_01_movies_vs_tv_shows.png
+    ├── chart_02_genre_distribution.png
+    ├── chart_03_country_distribution.png
+    ├── chart_04_content_addition_trends.png
+    ├── chart_05_release_year_analysis.png
+    ├── chart_06_top_directors.png
+    ├── chart_07_movie_duration.png
+    ├── chart_08_content_ratings.png
+    ├── chart_09_correlation_heatmap.png
+    ├── chart_10_pair_plot.png
+    ├── elbow_method.png
+    ├── silhouette_score.png
+    └── cluster_visualization.png
+```
+
+## 9. How to Run the Project
+
+1. Clone the repository.
 2. Install the required Python libraries.
-3. Open the Jupyter Notebook in Jupyter Notebook or Visual Studio Code.
-4. Make sure the dataset is available at the path used in the notebook.
-5. Run the notebook cells in sequence.
+3. Open the Jupyter Notebook in VS Code or Jupyter.
+4. Ensure the dataset path is correct.
+5. Execute the notebook cells sequentially.
 
-## Conclusion
-This project provides an overview of Netflix's content library through data cleaning, exploratory analysis, visualization, and clustering concepts. The analysis helps identify patterns in content type, genres, countries, ratings, release years, and duration, which can contribute to better understanding of Netflix's content portfolio.
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+## 10. Business Relevance
+
+The analysis provides a structured understanding of Netflix's content catalogue. It can help stakeholders examine content distribution, identify prominent genres and production regions, understand content characteristics, and explore similarities among titles.
+
+These findings can contribute to content portfolio assessment and support data-informed programming and acquisition strategies.
+
+## 11. Conclusion
+
+The project demonstrates an end-to-end data analytics workflow involving data understanding, preprocessing, exploratory analysis, visualization, and unsupervised machine learning.
+
+It applies Python-based analytical techniques to a real-world entertainment dataset and explores how data-driven insights can contribute to understanding a streaming platform's content portfolio.
+
+---
+
+**Developed as an Individual Internship Project at Labmentix.**
