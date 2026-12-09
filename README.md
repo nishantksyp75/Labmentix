@@ -67,61 +67,59 @@ EDA was performed to understand the distribution, characteristics, and relations
 
 Analyzes the distribution of Movies and TV Shows in the dataset.
 
-![Movies vs TV Shows](images/chart_01_movies_vs_tv_shows.png)
+![Movies vs TV Shows](images/Moviesvstvshows.png)
 
 ### 5.2 Genre Distribution
 
 Identifies the most frequently occurring genres in Netflix's catalogue.
 
-![Genre Distribution](images/chart_02_genre_distribution.png)
-
+![Top 10 Genres](images/top10generes.png)
 ### 5.3 Country-wise Content Distribution
 
 Examines the countries contributing content to Netflix.
 
-![Country Distribution](images/chart_03_country_distribution.png)
+![Top 10 Countries](images/top10countries%20producing%20netflix%20content.png)
 
 ### 5.4 Content Addition Trends
 
 Analyzes how Netflix's content additions vary over time.
 
-![Content Addition Trends](images/chart_04_content_addition_trends.png)
+![Netflix Content Added by Year](images/netflixcontent%20added%20by%20year.png)
 
 ### 5.5 Release Year Analysis
 
 Explores the release-year distribution of Movies and TV Shows.
 
-![Release Year Analysis](images/chart_05_release_year_analysis.png)
+![Movies vs TV Shows by Release Year](images/moviesvs%20tvshows%20by%20release%20year.png)
 
 ### 5.6 Top Directors
 
 Identifies directors with the highest number of titles in the dataset.
 
-![Top Directors](images/chart_06_top_directors.png)
+![Top 10 Directors](images/Top%2010%20Directors%20on%20Netflix.png)
 
 ### 5.7 Movie Duration Distribution
 
 Examines the distribution of movie durations in minutes.
 
-![Movie Duration](images/chart_07_movie_duration.png)
+![Movie Duration Distribution](images/Movie%20Duration%20Distribution.png)
 
 ### 5.8 Content Rating Distribution
 
 Compares content ratings across Movies and TV Shows.
 
-![Content Ratings](images/chart_08_content_ratings.png)
-
+![Content Type by Rating](images/Content%20Type%20by%20Rating.png)
 ### 5.9 Correlation Heatmap
 
 Examines correlations between selected numerical variables.
 
-![Correlation Heatmap](images/chart_09_correlation_heatmap.png)
+![Correlation Heatmap](images/Correlation%20Heatmap.png)
 
 ### 5.10 Pair Plot
 
 Visualizes pairwise relationships between selected numerical features.
 
-![Pair Plot](images/chart_10_pair_plot.png)
+![Pair Plot](images/Pair%20Plot.png)
 
 ## 6. Clustering Methodology
 
